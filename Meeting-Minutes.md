@@ -1,23 +1,64 @@
 # Sprint 1 (September 15, 2026 to September 28, 2026)
 ***
 
-## Meeting 1.1
+## Meeting 0
 
 | Meeting Information | | Roll Call | |
 | :--- | :--- | :--- | :--- |
 | **Meeting Date** | 18/09/2026 | **Status** | **Attendee** |
-| **Meeting Time** | 10:00 AM - 11:00 AM (1h) | ✅ **Present** | Sudhansu, Cheyma, Othmane, Fatmagul, Ahcene |
-| **Meeting Format** | Discord Voice / In-Person | ❌ **Absent** | None |
+| **Meeting Time** | 04:15 PM - 06:00 PM (1h45) | ✅ **Present** | Sudhansu, Cheyma, Othmane, Fatmagul, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
 
 ### Progress Report
 * **Sudhansu** presented the task rundown and sprint goals.
-* **Sudhansu** created the initial GitHub issues and sprint milestone board.
-* The team divided the core Sprint 1 user stories and setup tasks among all members.
+* **Sudhansu** created the initial GitHub Repo.
+* The team discussed the project and got familiarized with the requirements.
 
 ### Problems Encountered
-* Clarification needed from the TA regarding acceptance criteria for external job API rate limits versus internal database listings.
+* Clarification needed from the TA regarding the tools allowed and the features expected for the project.
 
 ### Sharing of Information
-* **Othmane** is assigned to record and commit the official meeting minutes to the repository.
-* **Cheyma** is assigned to initialize Supabase Storage bucket policies for resume uploads.
-* The team agreed to complete their individual prompt entries in `AI_Log/<Name>/` before Wednesday's check-in.
+* The team agreed to meet up again to discuss the separation of tasks for sprint 1
+
+***
+
+## Meeting 1
+
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 24/09/2026 | **Status** | **Attendee** |
+| **Meeting Time** | 1:00 PM - 1:30 PM (30m) | ✅ **Present** | Fatmagul, Sudhansu, Othmane, Cheyma |
+| **Meeting Format** | In-Person | ❌ **Absent** | Ahcene |
+ 
+### Progress Report
+* The team discussed how to split the tasks for Sprint 1 among members.
+### Problems Encountered
+* Some of the requirements for Sprint 1 needed clarification from the TA.
+### Sharing of Information
+* **Suhansu** is in charge of the github setup and code demonstration
+* **Othmane** is in charge of the code demonstration and README file
+* **Cheyma** is in charge of the sprint planning
+* **Fatmagul** is in charge of the README file and meeting minutes
+* **Ahcene** is in charge of the team process definition and README file
+* **All members** have three User stories to do and are in charge of their AI usage logs
+
+***
+## Meeting 2
+ 
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 24/09/2026 | **Status** | **Attendee** |
+| **Meeting Time** | 4:15 PM - 6:00 PM (1h 45m) | ✅ **Present** | Fatmagul, Sudhansu, Othmane, Cheyma, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
+ 
+### Progress Report
+* The team began writing documentation, including the README, issues and sprint planning.
+* Group decisions were made regarding the documentation, workflow, etc.
+* Clarification for the sprint requirements were given by the TA
+### Problems Encountered
+* No significant problems encountered.
+### Sharing of Information
+* User stories were generated and shared among the members
+* Initial deadlines were put in place for sprint planning by Cheyma
+* Team process definitions have been decided and will need to be documented by Ahcene
+* All members should be done with their parts by sunday
