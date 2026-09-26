@@ -22,7 +22,7 @@
 
 ***
 
-## Meeting 1
+## Meeting 1.1
 
 | Meeting Information | | Roll Call | |
 | :--- | :--- | :--- | :--- |
@@ -43,7 +43,7 @@
 * **All members** have three User stories to do and are in charge of their AI usage logs
 
 ***
-## Meeting 2
+## Meeting 1.2
  
 | Meeting Information | | Roll Call | |
 | :--- | :--- | :--- | :--- |
