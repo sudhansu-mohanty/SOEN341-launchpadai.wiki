@@ -77,4 +77,4 @@
 - [ ] Compile the final submission document containing Cover Page, full README copy, and working GitHub URL - everyone[cite: 1].
 - [ ] Verify the repository visibility permissions allow course staff access - everyone[cite: 1, 4].
 
-(Link to top)[https://github.com/sudhansu-mohanty/SOEN341-launchpadai/wiki/Sprint-1-%7C-Task-Breakdown#-launchpadai--sprint-1-actionable-tasklist-15-pts]
+[[Link to the Top| https://github.com/sudhansu-mohanty/SOEN341-launchpadai/wiki/Sprint-1-%7C-Task-Breakdown#-launchpadai--sprint-1-actionable-tasklist-15-pts]]
