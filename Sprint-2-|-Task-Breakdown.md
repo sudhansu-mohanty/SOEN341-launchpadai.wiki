@@ -42,9 +42,9 @@
 *Assigned Leads:* **Fatmagul Dedek & Othmane Balmouddane**[cite: 1]
 
 #### 👤 Fatmagul Dedek (Application Modals & Original Feature UI)
-- [ ] **[TASK-2.09]** Build Application Submission Modal: Active resume selector dropdown, cover note text area, and confirmation dialog[cite: 1, 4].
+- [ ] **[TASK-2.09]** Build Application Submission Modal: Active resume selector dropdown, cover note pdf dropbox, and confirmation dialog[cite: 1, 4].
 - [ ] **[TASK-2.10]** Implement Submission Confirmation Banner & Toast system confirming application submission and routing to the tracker[cite: 1].
-- [ ] **[TASK-2.11]** Advance Team Original Feature: Tinder-style Swipe Discovery Deck (`US-11`) layout, gesture bindings, and save/dismiss cache[cite: 1, 4].
+- [ ] **[TASK-2.11]** SubmitApplication service, including duplicate-error handling. "Already applied" state on the apply button.
 - [ ] **[TEST-2.08]** File and complete 2 GitHub Acceptance Test issues for `US-08` (Application Submission Confirmation & Resume Attachment)[cite: 1, 4].
 - [ ] **[TEST-2.09]** File and complete 2 GitHub Acceptance Test issues for `US-11` (Swipe Discovery Deck Interactions & Exclusion Caching)[cite: 1, 4].
 - [ ] **[TEST-2.10]** File and complete 2 GitHub Acceptance Test issues for `US-12` (ATS Scorer Baseline Structure)[cite: 1, 4].
