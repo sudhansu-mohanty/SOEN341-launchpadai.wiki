@@ -148,3 +148,75 @@
   * The team will ask the TA to pick one, leaving space for it in Sprint 2. Basics and required points come first
 * **Next meeting:** Friday, October 16, 8-9 PM, online. The team aims to make good progress by then, and the final pre-submission meeting will be set at that meeting
 * The team works on each other's branches without conflicts
+
+
+## Meeting 2.3 (by Fatmagul)
+ 
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 22/10/2026 | **Status** | **Attendee** |
+| **Meeting Time** |  4:15 PM - 6:00 PM (1h 45m) | ✅ **Present** | Fatmagul, Sudhansu, Cheyma, Othmane, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
+ 
+### Progress Report
+* The progress of each team member was reviewed
+* Original feature was discussed and approved bby TA
+* Individual documentation was reminded for everyone
+* Sprint 2 planning was updated
+
+### Problems Encountered
+* Job submission bugs for some postings did not work, to be fixed
+
+### Sharing of Information
+* CI/CD remains to be done
+* resume modification feature need to be worked on
+* the apply modal needs to be mapped to main
+* create job button for recruiters
+
+***
+
+# Sprint 3 (October 26, 2026 to November 16, 2026)
+
+## Meeting 3.1 (by Fatmagul)
+ 
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 05/11/2026 | **Status** | **Attendee** |
+| **Meeting Time** |  4:15 PM - 6:00 PM (1h 45m) | ✅ **Present** | Fatmagul, Sudhansu, Cheyma, Othmane, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
+ 
+### Progress Report
+* The team got familiarized with sprint 3 requirements
+* Each member picked a feature that they were interested in
+
+### Problems Encountered
+* No significant problems encountered
+
+### Sharing of Information
+* **Cheyma** is assigned to implement job search activity metrics
+* **Sudhansu** is assigned to implement the AI resume reviewer
+* **Othmane** is assigned to implement notifications and reminders
+* **Fatmagul** is assigned to start implement the original feature
+* **Ahcene** is assigned to recruiter dashboard and posting management
+
+***
+
+## Meeting 3.2 (by Fatmagul)
+
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 12/11/2026 | **Status** | **Attendee** |
+| **Meeting Time** |  4:15 PM - 5:20 PM (1h 05m) | ✅ **Present** | Fatmagul, Sudhansu, Cheyma, Othmane, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
+ 
+### Progress Report
+* Most of the project has been done and reviewed
+
+### Problems Encountered
+* No significant problems encountered
+
+### Sharing of Information
+* Each member is tasked to complete individual documentation
+* The original feature needs to be started
+
+***
