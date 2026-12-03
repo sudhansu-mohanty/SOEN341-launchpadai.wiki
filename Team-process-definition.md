@@ -1,4 +1,4 @@
-# Team Process - Sprint 1
+# Team Process
 
 ## Workflow
 
