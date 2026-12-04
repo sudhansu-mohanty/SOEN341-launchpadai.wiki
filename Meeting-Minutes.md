@@ -220,3 +220,77 @@
 * The original feature needs to be started
 
 ***
+
+# Meeting Minutes — Sprint 4 | November 19, 2026
+
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 19/11/2026 | **Status** | **Attendee** |
+| **Meeting Time** | 4:15 PM - 5:20 PM (1h 05m) | ✅ **Present** | Fatmagul, Sudhansu, Cheyma, Othmane, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
+
+---
+
+### Progress Report
+
+* Sprint 3 deliverables have been fully completed and merged into main
+  * Resume scoring feature (PDF extraction + AI analysis via Groq) — Sudhansu (PR #108, #116)
+  * Original Networking feature (contact search by company) — Fatmagul (PR #137)
+  * Archive/restore job postings with Active/Closed/Archived tabs — Ahcene (PR #141)
+  * Notifications system for application status updates — Othmane (PR #117)
+  * Find Jobs and application flow improvements — Cheyma (PR #118)
+* All Sprint 3 AI logs and contribution documents have been submitted (PR #136)
+* Sprint 4 planning document reviewed and Sprint 4 milestone created on GitHub
+
+### Problems Encountered
+
+* No significant problems encountered
+* Minor CI/CD lockfile mismatch was resolved during Sprint 3 and the pipeline is now stable
+
+### Sharing of Information
+
+* Sprint 4 task assignments were distributed across the team:
+  * **Sudhansu** — AI job match recommendations (US-22), login page redirect, backend security hardening (SA-4.04), refactor AI resume pipeline (REF-4.06)
+  * **Cheyma** — Profile page improvements and job seeker/recruiter role handling
+  * **Othmane** — SonarQube integration and additional bug fixes
+  * **Ahcene** — Recruiter dashboard enhancements (applicant status filter, date sort)
+  * **Fatmagul** — README updates and remaining original feature polish
+* Team agreed to target all Sprint 4 feature PRs merged before November 28
+* Each member is tasked to complete their individual AI log and contribution documentation before the final demo
+* GitHub issues for Sprint 4 will be created with full user stories and acceptance tests
+
+# Meeting Minutes — Sprint 4 | November 28, 2026
+
+| Meeting Information | | Roll Call | |
+| :--- | :--- | :--- | :--- |
+| **Meeting Date** | 28/11/2026 | **Status** | **Attendee** |
+| **Meeting Time** | 4:15 PM - 5:20 PM (1h 05m) | ✅ **Present** | Fatmagul, Sudhansu, Cheyma, Othmane, Ahcene |
+| **Meeting Format** | In-Person | ❌ **Absent** | None |
+
+---
+
+### Progress Report
+
+* Most Sprint 4 feature development is complete and merged:
+  * Sudhansu — Job Match Recommendations tab built and committed (login page + `JobMatchesTab.tsx`, commit `c853dec0`); component refactored into its own file (`b96fbda2`)
+  * Ahcene — Recruiter dashboard applicant status filter and date sort merged (PR #155)
+  * Cheyma — Profile page refactor for job seeker and recruiter roles merged (PR #149, #151)
+  * Othmane — SonarQube Cloud CI integration added and bug fixes merged (PR #150, #152)
+* Sprint 4 GitHub issues created for all remaining tasks (REF-4.04, REF-4.06, REF-4.07, SA-4.04, SA-4.06, DOC-4.01, LOG-AI) with user stories and acceptance criteria
+
+### Problems Encountered
+
+* Intermittent "Failed to fetch" errors on the resume scoring feature traced to a missing `NEXT_PUBLIC_API_BASE_URL` environment variable and Groq API rate limiting (429 errors surfacing as 502) — fix in progress by Sudhansu
+* `JobMatchesTab.tsx` branch conflict flagged — to be resolved before the final PR to main
+
+### Sharing of Information
+
+* Team reviewed remaining Sprint 4 tasks before demo:
+  * **Sudhansu** — Resolve backend fetch failures (SA-4.04), complete REF-4.06 refactor sub-tasks, write Sprint 4 AI log and contribution doc
+  * **Cheyma** — Finalize Sprint 4 contributions document and co-lead GitHub issue creation
+  * **Othmane** — Complete Sprint 4 AI log and contribution doc
+  * **Ahcene** — Complete Sprint 4 contributions, finalize recruiter dashboard refactor
+  * **Fatmagul** — Complete Sprint 4 contributions and README polish
+* Final PRs and documentation to be merged before December 3 demo day
+* Each member reminded to close their assigned GitHub issues once work is confirmed done
+
